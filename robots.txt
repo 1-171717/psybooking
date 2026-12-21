@@ -43,4 +43,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://psybooking.deploya.ru/sitemap.xml
+Sitemap: https://1-171717.github.io/psybooking/sitemap.xml

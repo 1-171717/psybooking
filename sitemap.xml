@@ -1,37 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://psybooking.deploya.ru/</loc>
+    <loc>https://1-171717.github.io/psybooking/</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://psybooking.deploya.ru/trevoga/</loc>
+    <loc>https://1-171717.github.io/psybooking/trevoga.html</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://psybooking.deploya.ru/otnosheniya/</loc>
+    <loc>https://1-171717.github.io/psybooking/samootsenka.html</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://psybooking.deploya.ru/samootsenka/</loc>
+    <loc>https://1-171717.github.io/psybooking/granitsy.html</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://psybooking.deploya.ru/granitsy/</loc>
+    <loc>https://1-171717.github.io/psybooking/net-sil.html</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://psybooking.deploya.ru/net-sil/</loc>
-    <lastmod>2026-12-19</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://psybooking.deploya.ru/peremeny/</loc>
+    <loc>https://1-171717.github.io/psybooking/peremeny.html</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
