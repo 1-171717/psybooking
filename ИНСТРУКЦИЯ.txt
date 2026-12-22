@@ -1,7 +1,0 @@
-PsyBooking — загрузка на GitHub Pages
-
-Все страницы находятся в корне, без папок: главная — index.html; тематические страницы — granitsy.html, trevoga.html, samootsenka.html, net-sil.html, peremeny.html.
-
-Загрузите ВСЕ файлы из архива в корень репозитория 1-171717/psybooking (не создавая папку вокруг них), замените старые файлы и дождитесь публикации GitHub Pages.
-
-SEO-файлы robots.txt, sitemap.xml и llms.txt также должны лежать в корне репозитория.
